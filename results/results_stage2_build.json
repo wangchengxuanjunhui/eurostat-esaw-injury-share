@@ -1,0 +1,693 @@
+{
+ "assertions": [
+  {
+   "check": "2024 D_GE4 total>0 countries",
+   "got": 30,
+   "want": 30,
+   "ok": true
+  },
+  {
+   "check": "2024 FAT total>0 countries",
+   "got": 30,
+   "want": 30,
+   "ok": true
+  },
+  {
+   "check": "2024 D_GE4 valid countries",
+   "got": 30,
+   "want": 30,
+   "ok": true
+  },
+  {
+   "check": "2024 FAT valid countries",
+   "got": 29,
+   "want": 29,
+   "ok": true
+  },
+  {
+   "check": "2015 D_GE4 valid countries",
+   "got": 31,
+   "want": 31,
+   "ok": true
+  },
+  {
+   "check": "2015 FAT valid countries",
+   "got": 31,
+   "want": 31,
+   "ok": true
+  },
+  {
+   "check": "2024 FAT total>0 but sum13=0 countries",
+   "got": [
+    "IE"
+   ],
+   "want": [
+    "IE"
+   ],
+   "ok": true
+  },
+  {
+   "check": "2024 D_GE4 unk>20 countries",
+   "got": [
+    "CH",
+    "NO"
+   ],
+   "want": [
+    "CH",
+    "NO"
+   ],
+   "ok": true
+  },
+  {
+   "check": "2024 FAT unk>20 countries",
+   "got": [
+    "BE",
+    "CH",
+    "CZ",
+    "DK",
+    "FR",
+    "HR",
+    "IT",
+    "NO"
+   ],
+   "want": [
+    "BE",
+    "CH",
+    "CZ",
+    "DK",
+    "FR",
+    "HR",
+    "IT",
+    "NO"
+   ],
+   "ok": true
+  },
+  {
+   "check": "2024 FAT total<20 countries",
+   "got": 7,
+   "want": 7,
+   "ok": true
+  },
+  {
+   "check": "2024 FAT total<10 countries",
+   "got": 4,
+   "want": 4,
+   "ok": true
+  },
+  {
+   "check": "2020 flag_b D_GE4 countries",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "2020 flag_b FAT countries",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "2015 flag_b_pair",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "2024 flag_b_pair",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "grid rows",
+   "got": 527,
+   "want": 527,
+   "ok": true
+  },
+  {
+   "check": "2024 FAT median total",
+   "got": 35,
+   "want": 35,
+   "ok": true
+  },
+  {
+   "check": "2024 FAT total min",
+   "got": 3,
+   "want": 3,
+   "ok": true
+  },
+  {
+   "check": "2024 FAT total max",
+   "got": 709,
+   "want": 709,
+   "ok": true
+  },
+  {
+   "check": "2015 FAT median total",
+   "got": 43,
+   "want": 43,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 INJ010 median(s13)",
+   "got": 0.4025,
+   "want": 0.4025,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 INJ020 median(s13)",
+   "got": 0.1589,
+   "want": 0.1589,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 INJ030 median(s13)",
+   "got": 0.2338,
+   "want": 0.2338,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 INJ040 median(s13)",
+   "got": 0.0087,
+   "want": 0.0087,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 INJ050 median(s13)",
+   "got": 0.0409,
+   "want": 0.0409,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 INJ060 median(s13)",
+   "got": 0.0278,
+   "want": 0.0278,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 INJ070 median(s13)",
+   "got": 0.0018,
+   "want": 0.0018,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 INJ080 median(s13)",
+   "got": 0.0001,
+   "want": 0.0001,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 INJ090 median(s13)",
+   "got": 0.0006,
+   "want": 0.0006,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 INJ100 median(s13)",
+   "got": 0.0002,
+   "want": 0.0002,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 INJ110 median(s13)",
+   "got": 0.0027,
+   "want": 0.0027,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 INJ120 median(s13)",
+   "got": 0.0069,
+   "want": 0.0069,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 D_GE4 OTH median(s13)",
+   "got": 0.0116,
+   "want": 0.0116,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT INJ010 median(s13)",
+   "got": 0.0274,
+   "want": 0.0274,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT INJ020 median(s13)",
+   "got": 0.0258,
+   "want": 0.0258,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT INJ030 median(s13)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT INJ040 median(s13)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT INJ050 median(s13)",
+   "got": 0.296,
+   "want": 0.296,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT INJ060 median(s13)",
+   "got": 0.0096,
+   "want": 0.0096,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT INJ070 median(s13)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT INJ080 median(s13)",
+   "got": 0.0548,
+   "want": 0.0548,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT INJ090 median(s13)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT INJ100 median(s13)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT INJ110 median(s13)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT INJ120 median(s13)",
+   "got": 0.25,
+   "want": 0.25,
+   "ok": true
+  },
+  {
+   "check": "s1 2015 FAT OTH median(s13)",
+   "got": 0.0421,
+   "want": 0.0421,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 INJ010 median(s13)",
+   "got": 0.4239,
+   "want": 0.4239,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 INJ020 median(s13)",
+   "got": 0.1762,
+   "want": 0.1762,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 INJ030 median(s13)",
+   "got": 0.2271,
+   "want": 0.2271,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 INJ040 median(s13)",
+   "got": 0.0077,
+   "want": 0.0077,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 INJ050 median(s13)",
+   "got": 0.025,
+   "want": 0.025,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 INJ060 median(s13)",
+   "got": 0.0218,
+   "want": 0.0218,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 INJ070 median(s13)",
+   "got": 0.0023,
+   "want": 0.0023,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 INJ080 median(s13)",
+   "got": 0.0001,
+   "want": 0.0001,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 INJ090 median(s13)",
+   "got": 0.0005,
+   "want": 0.0005,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 INJ100 median(s13)",
+   "got": 0.0002,
+   "want": 0.0002,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 INJ110 median(s13)",
+   "got": 0.0029,
+   "want": 0.0029,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 INJ120 median(s13)",
+   "got": 0.009,
+   "want": 0.009,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 OTH median(s13)",
+   "got": 0.0055,
+   "want": 0.0055,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT INJ010 median(s13)",
+   "got": 0.034,
+   "want": 0.034,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT INJ020 median(s13)",
+   "got": 0.0612,
+   "want": 0.0612,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT INJ030 median(s13)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT INJ040 median(s13)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT INJ050 median(s13)",
+   "got": 0.2308,
+   "want": 0.2308,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT INJ060 median(s13)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT INJ070 median(s13)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT INJ080 median(s13)",
+   "got": 0.0385,
+   "want": 0.0385,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT INJ090 median(s13)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT INJ100 median(s13)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT INJ110 median(s13)",
+   "got": 0.003,
+   "want": 0.003,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT INJ120 median(s13)",
+   "got": 0.2313,
+   "want": 0.2313,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT OTH median(s13)",
+   "got": 0.0385,
+   "want": 0.0385,
+   "ok": true
+  }
+ ],
+ "n_assertions": 72,
+ "n_failed": 0,
+ "summary_by_year": {
+  "2008": {
+   "main_ge4": 28,
+   "main_fat": 28,
+   "clean_ge4": 28,
+   "clean_fat": 18,
+   "complete_pair": 18,
+   "flag_b_pair": 0,
+   "fat_ge20": 24
+  },
+  "2009": {
+   "main_ge4": 28,
+   "main_fat": 29,
+   "clean_ge4": 26,
+   "clean_fat": 18,
+   "complete_pair": 17,
+   "flag_b_pair": 0,
+   "fat_ge20": 25
+  },
+  "2010": {
+   "main_ge4": 29,
+   "main_fat": 30,
+   "clean_ge4": 28,
+   "clean_fat": 19,
+   "complete_pair": 19,
+   "flag_b_pair": 0,
+   "fat_ge20": 26
+  },
+  "2011": {
+   "main_ge4": 30,
+   "main_fat": 29,
+   "clean_ge4": 29,
+   "clean_fat": 19,
+   "complete_pair": 19,
+   "flag_b_pair": 2,
+   "fat_ge20": 24
+  },
+  "2012": {
+   "main_ge4": 30,
+   "main_fat": 29,
+   "clean_ge4": 29,
+   "clean_fat": 22,
+   "complete_pair": 22,
+   "flag_b_pair": 0,
+   "fat_ge20": 25
+  },
+  "2013": {
+   "main_ge4": 30,
+   "main_fat": 29,
+   "clean_ge4": 28,
+   "clean_fat": 19,
+   "complete_pair": 19,
+   "flag_b_pair": 1,
+   "fat_ge20": 24
+  },
+  "2014": {
+   "main_ge4": 31,
+   "main_fat": 31,
+   "clean_ge4": 29,
+   "clean_fat": 19,
+   "complete_pair": 19,
+   "flag_b_pair": 5,
+   "fat_ge20": 25
+  },
+  "2015": {
+   "main_ge4": 31,
+   "main_fat": 31,
+   "clean_ge4": 29,
+   "clean_fat": 18,
+   "complete_pair": 18,
+   "flag_b_pair": 0,
+   "fat_ge20": 26
+  },
+  "2016": {
+   "main_ge4": 31,
+   "main_fat": 31,
+   "clean_ge4": 30,
+   "clean_fat": 17,
+   "complete_pair": 17,
+   "flag_b_pair": 0,
+   "fat_ge20": 27
+  },
+  "2017": {
+   "main_ge4": 31,
+   "main_fat": 31,
+   "clean_ge4": 29,
+   "clean_fat": 18,
+   "complete_pair": 18,
+   "flag_b_pair": 2,
+   "fat_ge20": 25
+  },
+  "2018": {
+   "main_ge4": 31,
+   "main_fat": 31,
+   "clean_ge4": 30,
+   "clean_fat": 18,
+   "complete_pair": 18,
+   "flag_b_pair": 0,
+   "fat_ge20": 25
+  },
+  "2019": {
+   "main_ge4": 30,
+   "main_fat": 29,
+   "clean_ge4": 29,
+   "clean_fat": 16,
+   "complete_pair": 16,
+   "flag_b_pair": 1,
+   "fat_ge20": 23
+  },
+  "2020": {
+   "main_ge4": 30,
+   "main_fat": 30,
+   "clean_ge4": 29,
+   "clean_fat": 15,
+   "complete_pair": 15,
+   "flag_b_pair": 28,
+   "fat_ge20": 24
+  },
+  "2021": {
+   "main_ge4": 30,
+   "main_fat": 30,
+   "clean_ge4": 29,
+   "clean_fat": 15,
+   "complete_pair": 15,
+   "flag_b_pair": 0,
+   "fat_ge20": 23
+  },
+  "2022": {
+   "main_ge4": 30,
+   "main_fat": 30,
+   "clean_ge4": 28,
+   "clean_fat": 15,
+   "complete_pair": 15,
+   "flag_b_pair": 1,
+   "fat_ge20": 24
+  },
+  "2023": {
+   "main_ge4": 30,
+   "main_fat": 30,
+   "clean_ge4": 28,
+   "clean_fat": 17,
+   "complete_pair": 17,
+   "flag_b_pair": 2,
+   "fat_ge20": 25
+  },
+  "2024": {
+   "main_ge4": 30,
+   "main_fat": 29,
+   "clean_ge4": 28,
+   "clean_fat": 14,
+   "complete_pair": 14,
+   "flag_b_pair": 0,
+   "fat_ge20": 22
+  }
+ },
+ "flag_b_by_year": {
+  "2008": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2009": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2010": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2011": {
+   "D_GE4": 1,
+   "FAT": 2
+  },
+  "2012": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2013": {
+   "D_GE4": 1,
+   "FAT": 1
+  },
+  "2014": {
+   "D_GE4": 5,
+   "FAT": 5
+  },
+  "2015": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2016": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2017": {
+   "D_GE4": 2,
+   "FAT": 2
+  },
+  "2018": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2019": {
+   "D_GE4": 1,
+   "FAT": 1
+  },
+  "2020": {
+   "D_GE4": 28,
+   "FAT": 28
+  },
+  "2021": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2022": {
+   "D_GE4": 1,
+   "FAT": 1
+  },
+  "2023": {
+   "D_GE4": 1,
+   "FAT": 2
+  },
+  "2024": {
+   "D_GE4": 0,
+   "FAT": 0
+  }
+ },
+ "panel_rows": 527,
+ "panel_cols": 110
+}
