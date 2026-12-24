@@ -1,0 +1,429 @@
+{
+  "generated": "2026-12-24",
+  "source": "injury_panel.csv (阶段 2 面板, 527 行)",
+  "output": "Table_S1_country_year_full.csv",
+  "rows": 527,
+  "columns": 136,
+  "sha256": "e04f81be5e1d49e58eb252e3784e5bb812fefeca4977c86fd8c00131633ed130",
+  "denominator": "SUM13 = sum of 13 injury categories (INJ010-INJ120, OTH)",
+  "wilson": "95% score interval, z=1.959963984540054, x = n_c, n = sum13",
+  "units": "shares and Wilson limits are fractions 0-1 rounded to 6 decimals; multiply by 100 for %",
+  "column_blocks": {
+    "identity": [
+      "geo",
+      "year",
+      "flag_b_pair",
+      "complete_pair"
+    ],
+    "ge4_block": [
+      "valid_ge4",
+      "main_ge4",
+      "clean_ge4",
+      "flag_b_ge4",
+      "flag_u_ge4",
+      "flag_e_ge4",
+      "total_ge4",
+      "sum13_ge4",
+      "unk_ge4",
+      "cov_ge4",
+      "unk_share_ge4",
+      "resid_ge4",
+      "resid_share_ge4",
+      "n_INJ010_ge4",
+      "n_INJ020_ge4",
+      "n_INJ030_ge4",
+      "n_INJ040_ge4",
+      "n_INJ050_ge4",
+      "n_INJ060_ge4",
+      "n_INJ070_ge4",
+      "n_INJ080_ge4",
+      "n_INJ090_ge4",
+      "n_INJ100_ge4",
+      "n_INJ110_ge4",
+      "n_INJ120_ge4",
+      "n_OTH_ge4",
+      "s13_INJ010_ge4",
+      "s13_INJ020_ge4",
+      "s13_INJ030_ge4",
+      "s13_INJ040_ge4",
+      "s13_INJ050_ge4",
+      "s13_INJ060_ge4",
+      "s13_INJ070_ge4",
+      "s13_INJ080_ge4",
+      "s13_INJ090_ge4",
+      "s13_INJ100_ge4",
+      "s13_INJ110_ge4",
+      "s13_INJ120_ge4",
+      "s13_OTH_ge4",
+      "wlo_INJ010_ge4",
+      "wlo_INJ020_ge4",
+      "wlo_INJ030_ge4",
+      "wlo_INJ040_ge4",
+      "wlo_INJ050_ge4",
+      "wlo_INJ060_ge4",
+      "wlo_INJ070_ge4",
+      "wlo_INJ080_ge4",
+      "wlo_INJ090_ge4",
+      "wlo_INJ100_ge4",
+      "wlo_INJ110_ge4",
+      "wlo_INJ120_ge4",
+      "wlo_OTH_ge4",
+      "whi_INJ010_ge4",
+      "whi_INJ020_ge4",
+      "whi_INJ030_ge4",
+      "whi_INJ040_ge4",
+      "whi_INJ050_ge4",
+      "whi_INJ060_ge4",
+      "whi_INJ070_ge4",
+      "whi_INJ080_ge4",
+      "whi_INJ090_ge4",
+      "whi_INJ100_ge4",
+      "whi_INJ110_ge4",
+      "whi_INJ120_ge4",
+      "whi_OTH_ge4"
+    ],
+    "fat_block": [
+      "valid_fat",
+      "main_fat",
+      "clean_fat",
+      "fat_ge20",
+      "fat_ge10",
+      "flag_b_fat",
+      "flag_u_fat",
+      "flag_e_fat",
+      "total_fat",
+      "sum13_fat",
+      "unk_fat",
+      "cov_fat",
+      "unk_share_fat",
+      "resid_fat",
+      "resid_share_fat",
+      "n_INJ010_fat",
+      "n_INJ020_fat",
+      "n_INJ030_fat",
+      "n_INJ040_fat",
+      "n_INJ050_fat",
+      "n_INJ060_fat",
+      "n_INJ070_fat",
+      "n_INJ080_fat",
+      "n_INJ090_fat",
+      "n_INJ100_fat",
+      "n_INJ110_fat",
+      "n_INJ120_fat",
+      "n_OTH_fat",
+      "s13_INJ010_fat",
+      "s13_INJ020_fat",
+      "s13_INJ030_fat",
+      "s13_INJ040_fat",
+      "s13_INJ050_fat",
+      "s13_INJ060_fat",
+      "s13_INJ070_fat",
+      "s13_INJ080_fat",
+      "s13_INJ090_fat",
+      "s13_INJ100_fat",
+      "s13_INJ110_fat",
+      "s13_INJ120_fat",
+      "s13_OTH_fat",
+      "wlo_INJ010_fat",
+      "wlo_INJ020_fat",
+      "wlo_INJ030_fat",
+      "wlo_INJ040_fat",
+      "wlo_INJ050_fat",
+      "wlo_INJ060_fat",
+      "wlo_INJ070_fat",
+      "wlo_INJ080_fat",
+      "wlo_INJ090_fat",
+      "wlo_INJ100_fat",
+      "wlo_INJ110_fat",
+      "wlo_INJ120_fat",
+      "wlo_OTH_fat",
+      "whi_INJ010_fat",
+      "whi_INJ020_fat",
+      "whi_INJ030_fat",
+      "whi_INJ040_fat",
+      "whi_INJ050_fat",
+      "whi_INJ060_fat",
+      "whi_INJ070_fat",
+      "whi_INJ080_fat",
+      "whi_INJ090_fat",
+      "whi_INJ100_fat",
+      "whi_INJ110_fat",
+      "whi_INJ120_fat",
+      "whi_OTH_fat"
+    ]
+  },
+  "assertions_total": 32,
+  "assertions_failed": 0,
+  "tests": [
+    {
+      "assert": "csv_rows",
+      "ok": true,
+      "got": 527,
+      "expected": 527
+    },
+    {
+      "assert": "csv_cols",
+      "ok": true,
+      "got": 136,
+      "expected": 136
+    },
+    {
+      "assert": "csv_countries",
+      "ok": true,
+      "got": 31,
+      "expected": 31
+    },
+    {
+      "assert": "csv_years",
+      "ok": true,
+      "got": 17,
+      "expected": 17
+    },
+    {
+      "assert": "csv_first",
+      "ok": true,
+      "got": [
+        "AT",
+        "2008"
+      ],
+      "expected": [
+        "AT",
+        "2008"
+      ]
+    },
+    {
+      "assert": "csv_last",
+      "ok": true,
+      "got": [
+        "UK",
+        "2024"
+      ],
+      "expected": [
+        "UK",
+        "2024"
+      ]
+    },
+    {
+      "assert": "valid_ge4",
+      "ok": true,
+      "got": 510,
+      "expected": 510
+    },
+    {
+      "assert": "valid_fat",
+      "ok": true,
+      "got": 507,
+      "expected": 507
+    },
+    {
+      "assert": "main_eq_valid",
+      "ok": true,
+      "got": true,
+      "expected": true
+    },
+    {
+      "assert": "y2024_counts",
+      "ok": true,
+      "got": [
+        30,
+        29,
+        28,
+        14,
+        14,
+        22
+      ],
+      "expected": [
+        30,
+        29,
+        28,
+        14,
+        14,
+        22
+      ]
+    },
+    {
+      "assert": "y2015_counts",
+      "ok": true,
+      "got": [
+        31,
+        31,
+        29,
+        18,
+        18
+      ],
+      "expected": [
+        31,
+        31,
+        29,
+        18,
+        18
+      ]
+    },
+    {
+      "assert": "flag_b_pair_sum",
+      "ok": true,
+      "got": 42,
+      "expected": 42
+    },
+    {
+      "assert": "flag_b_fat_sum",
+      "ok": true,
+      "got": 42,
+      "expected": 42
+    },
+    {
+      "assert": "flag_b_ge4_sum",
+      "ok": true,
+      "got": 40,
+      "expected": 40
+    },
+    {
+      "assert": "share_sum_dev_lt_5e-6",
+      "ok": true,
+      "got": true,
+      "expected": true
+    },
+    {
+      "assert": "share_equals_n_over_sum13",
+      "ok": true,
+      "got": 0.0,
+      "expected": 0.0
+    },
+    {
+      "assert": "wilson_ordered_count",
+      "ok": true,
+      "got": 0,
+      "expected": 0
+    },
+    {
+      "assert": "wilson_computed_cells",
+      "ok": true,
+      "got": 13221,
+      "expected": 13221
+    },
+    {
+      "assert": "invalid_rows_blank_shares",
+      "ok": true,
+      "got": 0,
+      "expected": 0
+    },
+    {
+      "assert": "share_matches_panel_src",
+      "ok": true,
+      "got": true,
+      "expected": true
+    },
+    {
+      "assert": "wilson_2024_extremes_checked",
+      "ok": true,
+      "got": 52,
+      "expected": 52
+    },
+    {
+      "assert": "wilson_2024_extremes_match",
+      "ok": true,
+      "got": 0,
+      "expected": 0
+    },
+    {
+      "assert": "SE2024_fat_INJ120",
+      "ok": true,
+      "got": [
+        30,
+        34,
+        0.882353,
+        0.733792,
+        0.953286
+      ],
+      "expected": [
+        30,
+        34,
+        0.882353,
+        0.733792,
+        0.953286
+      ]
+    },
+    {
+      "assert": "DK2024_fat_INJ050",
+      "ok": true,
+      "got": [
+        5,
+        5,
+        1.0,
+        0.565518,
+        1.0
+      ],
+      "expected": [
+        5,
+        5,
+        1.0,
+        0.565518,
+        1.0
+      ]
+    },
+    {
+      "assert": "DK2024_fat_INJ050_pct",
+      "ok": true,
+      "got": "56.55",
+      "expected": "56.55"
+    },
+    {
+      "assert": "IE2024_fat_invalid_blank",
+      "ok": true,
+      "got": [
+        "0",
+        "",
+        "",
+        ""
+      ],
+      "expected": [
+        "0",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "assert": "UK2019_ge4_blank",
+      "ok": true,
+      "got": [
+        "0",
+        ""
+      ],
+      "expected": [
+        "0",
+        ""
+      ]
+    },
+    {
+      "assert": "median_2024_match",
+      "ok": true,
+      "got": 0,
+      "expected": 0
+    },
+    {
+      "assert": "median_pooled_match",
+      "ok": true,
+      "got": 0,
+      "expected": 0
+    },
+    {
+      "assert": "fat20_n",
+      "ok": true,
+      "got": 22,
+      "expected": 22
+    },
+    {
+      "assert": "fat20_INJ050_median",
+      "ok": true,
+      "got": 0.235354,
+      "expected": 0.235354
+    },
+    {
+      "assert": "fat20_INJ120_median",
+      "ok": true,
+      "got": 0.178922,
+      "expected": 0.178922
+    }
+  ]
+}
