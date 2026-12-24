@@ -1,0 +1,4545 @@
+{
+ "dataset": "hsw_mi07",
+ "label": "Accidents at work by type of injury and severity (NACE Rev. 2 activity A, C-N)",
+ "updated": "2026-09-25T11:00:00+0200",
+ "dimensions": [
+  "freq",
+  "unit",
+  "injury",
+  "severity",
+  "nace_r2",
+  "geo",
+  "time"
+ ],
+ "years": [
+  "2008",
+  "2009",
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "nace_r2": [
+  "A_C-N"
+ ],
+ "injury_labels": {
+  "INJ010": "Wounds and superficial injuries",
+  "INJ020": "Bone fractures",
+  "INJ030": "Dislocations, sprains and strains",
+  "INJ040": "Traumatic amputations (loss of body parts)",
+  "INJ050": "Concussions and internal injuries",
+  "INJ060": "Burns, scalds and frostbites",
+  "INJ070": "Poisonings and infections",
+  "INJ080": "Drownings and asphyxiations",
+  "INJ090": "Effects of sound, vibration and pressure",
+  "INJ100": "Effects of temperature extremes, light and radiation",
+  "INJ110": "Shocks",
+  "INJ120": "Multiple injuries",
+  "OTH": "Other not elsewhere mentioned",
+  "TOTAL": "Total",
+  "UNK": "Unspecified"
+ },
+ "severity_codes": [
+  "D14-20",
+  "D21-M1",
+  "D4-6",
+  "D7-13",
+  "D_GE183_PI",
+  "D_GE4",
+  "FAT",
+  "M1-3",
+  "M3-6",
+  "NSP",
+  "TOTAL",
+  "UNK"
+ ],
+ "n_geos": 31,
+ "status_flag_counts": {
+  "b": 6371,
+  "u": 977,
+  "e": 499
+ },
+ "by_year": {
+  "2008": {
+   "D_GE4": {
+    "n_countries": 28,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4219,
+      "q1": 0.3281,
+      "q3": 0.507,
+      "n": 28
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.1839,
+      "q1": 0.106,
+      "q3": 0.3055,
+      "n": 28
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1564,
+      "q1": 0.106,
+      "q3": 0.2484,
+      "n": 28
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.028,
+      "q1": 0.0196,
+      "q3": 0.0336,
+      "n": 28
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0199,
+      "q1": 0.0083,
+      "q3": 0.0483,
+      "n": 28
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0106,
+      "q1": 0.0015,
+      "q3": 0.0266,
+      "n": 28
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4219,
+     "INJ020": 0.1564,
+     "INJ030": 0.1839,
+     "INJ040": 0.0092,
+     "INJ050": 0.0199,
+     "INJ060": 0.028,
+     "INJ070": 0.0022,
+     "INJ080": 0.0002,
+     "INJ090": 0.0002,
+     "INJ100": 0.0004,
+     "INJ110": 0.0015,
+     "INJ120": 0.0091,
+     "OTH": 0.0106
+    },
+    "unk_share_median": 0.0097,
+    "unk_share_max": 0.144,
+    "coverage_median": 0.9903,
+    "coverage_min": 0.8559,
+    "total_median": 28230.0,
+    "total_min": 1352,
+    "total_max": 781673,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 0
+   },
+   "FAT": {
+    "n_countries": 28,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.2972,
+      "q1": 0.1132,
+      "q3": 0.381,
+      "n": 28
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.2718,
+      "q1": 0.1667,
+      "q3": 0.322,
+      "n": 28
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.093,
+      "q1": 0.0251,
+      "q3": 0.1851,
+      "n": 28
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0764,
+      "q1": 0.0,
+      "q3": 0.1636,
+      "n": 28
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0474,
+      "q1": 0.0,
+      "q3": 0.0682,
+      "n": 28
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.0292,
+      "q1": 0.0,
+      "q3": 0.0676,
+      "n": 28
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0292,
+     "INJ020": 0.093,
+     "INJ030": 0.0,
+     "INJ040": 0.0022,
+     "INJ050": 0.2718,
+     "INJ060": 0.0129,
+     "INJ070": 0.0,
+     "INJ080": 0.0474,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0217,
+     "INJ120": 0.2972,
+     "OTH": 0.0764
+    },
+    "unk_share_median": 0.045,
+    "unk_share_max": 0.4474,
+    "coverage_median": 0.955,
+    "coverage_min": 0.5526,
+    "total_median": 77.5,
+    "total_min": 2,
+    "total_max": 740,
+    "total_lt10": 2,
+    "total_lt20": 4,
+    "nonzero_cats_median": 7.0,
+    "flag_b_country_years": 0
+   }
+  },
+  "2009": {
+   "D_GE4": {
+    "n_countries": 28,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4352,
+      "q1": 0.3233,
+      "q3": 0.5111,
+      "n": 28
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2165,
+      "q1": 0.1392,
+      "q3": 0.3077,
+      "n": 28
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1535,
+      "q1": 0.1056,
+      "q3": 0.2538,
+      "n": 28
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0281,
+      "q1": 0.0152,
+      "q3": 0.0517,
+      "n": 28
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0277,
+      "q1": 0.0205,
+      "q3": 0.0329,
+      "n": 28
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0085,
+      "q1": 0.0014,
+      "q3": 0.022,
+      "n": 28
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4352,
+     "INJ020": 0.1535,
+     "INJ030": 0.2165,
+     "INJ040": 0.0082,
+     "INJ050": 0.0281,
+     "INJ060": 0.0277,
+     "INJ070": 0.002,
+     "INJ080": 0.0,
+     "INJ090": 0.0002,
+     "INJ100": 0.0002,
+     "INJ110": 0.0019,
+     "INJ120": 0.0079,
+     "OTH": 0.0085
+    },
+    "unk_share_median": 0.0114,
+    "unk_share_max": 0.9514,
+    "coverage_median": 0.9886,
+    "coverage_min": 0.0486,
+    "total_median": 25593.5,
+    "total_min": 872,
+    "total_max": 698070,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 11.5,
+    "flag_b_country_years": 0
+   },
+   "FAT": {
+    "n_countries": 29,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.2857,
+      "q1": 0.1379,
+      "q3": 0.4167,
+      "n": 29
+     },
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.2598,
+      "q1": 0.1379,
+      "q3": 0.4082,
+      "n": 29
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1282,
+      "q1": 0.0316,
+      "q3": 0.1892,
+      "n": 29
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0567,
+      "q1": 0.0095,
+      "q3": 0.0833,
+      "n": 29
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.037,
+      "q1": 0.0,
+      "q3": 0.212,
+      "n": 29
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.0286,
+      "q1": 0.0,
+      "q3": 0.0612,
+      "n": 29
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0286,
+     "INJ020": 0.1282,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.2857,
+     "INJ060": 0.0101,
+     "INJ070": 0.0028,
+     "INJ080": 0.0567,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0199,
+     "INJ120": 0.2598,
+     "OTH": 0.037
+    },
+    "unk_share_median": 0.044,
+    "unk_share_max": 0.4194,
+    "coverage_median": 0.956,
+    "coverage_min": 0.5806,
+    "total_median": 63,
+    "total_min": 5,
+    "total_max": 633,
+    "total_lt10": 3,
+    "total_lt20": 4,
+    "nonzero_cats_median": 8.0,
+    "flag_b_country_years": 0
+   }
+  },
+  "2010": {
+   "D_GE4": {
+    "n_countries": 29,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4306,
+      "q1": 0.3214,
+      "q3": 0.5022,
+      "n": 29
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2222,
+      "q1": 0.1487,
+      "q3": 0.3268,
+      "n": 29
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1653,
+      "q1": 0.1183,
+      "q3": 0.2576,
+      "n": 29
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0266,
+      "q1": 0.0216,
+      "q3": 0.0325,
+      "n": 29
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0247,
+      "q1": 0.0113,
+      "q3": 0.0575,
+      "n": 29
+     },
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.0086,
+      "q1": 0.0025,
+      "q3": 0.0149,
+      "n": 29
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4306,
+     "INJ020": 0.1653,
+     "INJ030": 0.2222,
+     "INJ040": 0.0073,
+     "INJ050": 0.0247,
+     "INJ060": 0.0266,
+     "INJ070": 0.0021,
+     "INJ080": 0.0,
+     "INJ090": 0.0003,
+     "INJ100": 0.0003,
+     "INJ110": 0.0021,
+     "INJ120": 0.0086,
+     "OTH": 0.0086
+    },
+    "unk_share_median": 0.0117,
+    "unk_share_max": 0.9528,
+    "coverage_median": 0.9883,
+    "coverage_min": 0.0472,
+    "total_median": 21840,
+    "total_min": 902,
+    "total_max": 761280,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 11.0,
+    "flag_b_country_years": 0
+   },
+   "FAT": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.2572,
+      "q1": 0.1628,
+      "q3": 0.3855,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.2412,
+      "q1": 0.1212,
+      "q3": 0.3273,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0997,
+      "q1": 0.0222,
+      "q3": 0.1401,
+      "n": 30
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0618,
+      "q1": 0.0199,
+      "q3": 0.1111,
+      "n": 30
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0581,
+      "q1": 0.0,
+      "q3": 0.1652,
+      "n": 30
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.0332,
+      "q1": 0.0096,
+      "q3": 0.0634,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0332,
+     "INJ020": 0.0997,
+     "INJ030": 0.0,
+     "INJ040": 0.0047,
+     "INJ050": 0.2412,
+     "INJ060": 0.0234,
+     "INJ070": 0.0,
+     "INJ080": 0.0618,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0,
+     "INJ120": 0.2572,
+     "OTH": 0.0581
+    },
+    "unk_share_median": 0.0422,
+    "unk_share_max": 0.375,
+    "coverage_median": 0.9577,
+    "coverage_min": 0.625,
+    "total_median": 56.0,
+    "total_min": 2,
+    "total_max": 622,
+    "total_lt10": 1,
+    "total_lt20": 4,
+    "nonzero_cats_median": 7.5,
+    "flag_b_country_years": 0
+   }
+  },
+  "2011": {
+   "D_GE4": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4105,
+      "q1": 0.3097,
+      "q3": 0.4799,
+      "n": 30
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2203,
+      "q1": 0.1564,
+      "q3": 0.3046,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1644,
+      "q1": 0.1198,
+      "q3": 0.2224,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0305,
+      "q1": 0.0127,
+      "q3": 0.0573,
+      "n": 30
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0271,
+      "q1": 0.0218,
+      "q3": 0.0338,
+      "n": 30
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0102,
+      "q1": 0.0025,
+      "q3": 0.0267,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4105,
+     "INJ020": 0.1644,
+     "INJ030": 0.2203,
+     "INJ040": 0.0098,
+     "INJ050": 0.0305,
+     "INJ060": 0.0271,
+     "INJ070": 0.0022,
+     "INJ080": 0.0,
+     "INJ090": 0.0002,
+     "INJ100": 0.0003,
+     "INJ110": 0.0025,
+     "INJ120": 0.0086,
+     "OTH": 0.0102
+    },
+    "unk_share_median": 0.0096,
+    "unk_share_max": 0.9523,
+    "coverage_median": 0.9904,
+    "coverage_min": 0.0477,
+    "total_median": 14566.0,
+    "total_min": 609,
+    "total_max": 747560,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 1
+   },
+   "FAT": {
+    "n_countries": 29,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.2642,
+      "q1": 0.1892,
+      "q3": 0.3462,
+      "n": 29
+     },
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.2143,
+      "q1": 0.1111,
+      "q3": 0.4,
+      "n": 29
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0714,
+      "q1": 0.0385,
+      "q3": 0.2,
+      "n": 29
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0565,
+      "q1": 0.0189,
+      "q3": 0.0855,
+      "n": 29
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0417,
+      "q1": 0.0,
+      "q3": 0.2222,
+      "n": 29
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.0357,
+      "q1": 0.0062,
+      "q3": 0.0849,
+      "n": 29
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0357,
+     "INJ020": 0.0714,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.2642,
+     "INJ060": 0.0333,
+     "INJ070": 0.0,
+     "INJ080": 0.0565,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0,
+     "INJ120": 0.2143,
+     "OTH": 0.0417
+    },
+    "unk_share_median": 0.061,
+    "unk_share_max": 0.3878,
+    "coverage_median": 0.939,
+    "coverage_min": 0.6122,
+    "total_median": 49,
+    "total_min": 1,
+    "total_max": 510,
+    "total_lt10": 2,
+    "total_lt20": 5,
+    "nonzero_cats_median": 7.0,
+    "flag_b_country_years": 2
+   }
+  },
+  "2012": {
+   "D_GE4": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4247,
+      "q1": 0.2879,
+      "q3": 0.4847,
+      "n": 30
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2089,
+      "q1": 0.1285,
+      "q3": 0.2864,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1611,
+      "q1": 0.1241,
+      "q3": 0.22,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0312,
+      "q1": 0.0193,
+      "q3": 0.0707,
+      "n": 30
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0287,
+      "q1": 0.0207,
+      "q3": 0.0331,
+      "n": 30
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0113,
+      "q1": 0.0022,
+      "q3": 0.0283,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4247,
+     "INJ020": 0.1611,
+     "INJ030": 0.2089,
+     "INJ040": 0.0071,
+     "INJ050": 0.0312,
+     "INJ060": 0.0287,
+     "INJ070": 0.0024,
+     "INJ080": 0.0001,
+     "INJ090": 0.0004,
+     "INJ100": 0.0003,
+     "INJ110": 0.0026,
+     "INJ120": 0.0087,
+     "OTH": 0.0113
+    },
+    "unk_share_median": 0.0072,
+    "unk_share_max": 0.9523,
+    "coverage_median": 0.9928,
+    "coverage_min": 0.0477,
+    "total_median": 20556.0,
+    "total_min": 1063,
+    "total_max": 709940,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 0
+   },
+   "FAT": {
+    "n_countries": 29,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.2727,
+      "q1": 0.1791,
+      "q3": 0.4681,
+      "n": 29
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.25,
+      "q1": 0.1562,
+      "q3": 0.35,
+      "n": 29
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0952,
+      "q1": 0.0318,
+      "q3": 0.2241,
+      "n": 29
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0789,
+      "q1": 0.0075,
+      "q3": 0.2447,
+      "n": 29
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0338,
+      "q1": 0.0,
+      "q3": 0.0902,
+      "n": 29
+     },
+     {
+      "cat": "INJ110",
+      "label": "Shocks",
+      "median": 0.0226,
+      "q1": 0.0,
+      "q3": 0.0536,
+      "n": 29
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0111,
+     "INJ020": 0.0952,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.25,
+     "INJ060": 0.0211,
+     "INJ070": 0.0063,
+     "INJ080": 0.0338,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0226,
+     "INJ120": 0.2727,
+     "OTH": 0.0789
+    },
+    "unk_share_median": 0.0545,
+    "unk_share_max": 0.5135,
+    "coverage_median": 0.9455,
+    "coverage_min": 0.4865,
+    "total_median": 50,
+    "total_min": 7,
+    "total_max": 524,
+    "total_lt10": 2,
+    "total_lt20": 4,
+    "nonzero_cats_median": 8.0,
+    "flag_b_country_years": 0
+   }
+  },
+  "2013": {
+   "D_GE4": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4181,
+      "q1": 0.2928,
+      "q3": 0.4487,
+      "n": 30
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2097,
+      "q1": 0.1291,
+      "q3": 0.2942,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1611,
+      "q1": 0.1166,
+      "q3": 0.2324,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0317,
+      "q1": 0.019,
+      "q3": 0.0668,
+      "n": 30
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0256,
+      "q1": 0.0189,
+      "q3": 0.0305,
+      "n": 30
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0126,
+      "q1": 0.0025,
+      "q3": 0.0448,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4181,
+     "INJ020": 0.1611,
+     "INJ030": 0.2097,
+     "INJ040": 0.008,
+     "INJ050": 0.0317,
+     "INJ060": 0.0256,
+     "INJ070": 0.0023,
+     "INJ080": 0.0,
+     "INJ090": 0.0004,
+     "INJ100": 0.0003,
+     "INJ110": 0.0024,
+     "INJ120": 0.0116,
+     "OTH": 0.0126
+    },
+    "unk_share_median": 0.0075,
+    "unk_share_max": 0.9562,
+    "coverage_median": 0.9925,
+    "coverage_min": 0.0438,
+    "total_median": 14422.5,
+    "total_min": 1180,
+    "total_max": 724129,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 1
+   },
+   "FAT": {
+    "n_countries": 29,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.3182,
+      "q1": 0.1579,
+      "q3": 0.4545,
+      "n": 29
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.2917,
+      "q1": 0.1579,
+      "q3": 0.3846,
+      "n": 29
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0909,
+      "q1": 0.0043,
+      "q3": 0.2372,
+      "n": 29
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0682,
+      "q1": 0.0279,
+      "q3": 0.125,
+      "n": 29
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.05,
+      "q1": 0.0,
+      "q3": 0.0803,
+      "n": 29
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0231,
+      "q1": 0.0,
+      "q3": 0.0455,
+      "n": 29
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0093,
+     "INJ020": 0.0682,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.2917,
+     "INJ060": 0.0231,
+     "INJ070": 0.0,
+     "INJ080": 0.05,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0,
+     "INJ120": 0.3182,
+     "OTH": 0.0909
+    },
+    "unk_share_median": 0.0529,
+    "unk_share_max": 0.6,
+    "coverage_median": 0.9471,
+    "coverage_min": 0.4,
+    "total_median": 52,
+    "total_min": 4,
+    "total_max": 492,
+    "total_lt10": 3,
+    "total_lt20": 5,
+    "nonzero_cats_median": 6.0,
+    "flag_b_country_years": 1
+   }
+  },
+  "2014": {
+   "D_GE4": {
+    "n_countries": 31,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4189,
+      "q1": 0.2772,
+      "q3": 0.4481,
+      "n": 31
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2372,
+      "q1": 0.1531,
+      "q3": 0.2925,
+      "n": 31
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.162,
+      "q1": 0.1219,
+      "q3": 0.2415,
+      "n": 31
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0362,
+      "q1": 0.0197,
+      "q3": 0.0635,
+      "n": 31
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0262,
+      "q1": 0.018,
+      "q3": 0.028,
+      "n": 31
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.012,
+      "q1": 0.0024,
+      "q3": 0.057,
+      "n": 31
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4189,
+     "INJ020": 0.162,
+     "INJ030": 0.2372,
+     "INJ040": 0.0093,
+     "INJ050": 0.0362,
+     "INJ060": 0.0262,
+     "INJ070": 0.0019,
+     "INJ080": 0.0,
+     "INJ090": 0.0004,
+     "INJ100": 0.0004,
+     "INJ110": 0.0025,
+     "INJ120": 0.0071,
+     "OTH": 0.012
+    },
+    "unk_share_median": 0.0117,
+    "unk_share_max": 0.9518,
+    "coverage_median": 0.9883,
+    "coverage_min": 0.0482,
+    "total_median": 15918,
+    "total_min": 835,
+    "total_max": 706980,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 5
+   },
+   "FAT": {
+    "n_countries": 31,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.2609,
+      "q1": 0.1579,
+      "q3": 0.3395,
+      "n": 31
+     },
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.2579,
+      "q1": 0.1429,
+      "q3": 0.4255,
+      "n": 31
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.069,
+      "q1": 0.0168,
+      "q3": 0.2195,
+      "n": 31
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0588,
+      "q1": 0.0087,
+      "q3": 0.1053,
+      "n": 31
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0532,
+      "q1": 0.0186,
+      "q3": 0.1061,
+      "n": 31
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.0168,
+      "q1": 0.0,
+      "q3": 0.0323,
+      "n": 31
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0168,
+     "INJ020": 0.0532,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.2609,
+     "INJ060": 0.0122,
+     "INJ070": 0.0,
+     "INJ080": 0.0588,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0,
+     "INJ120": 0.2579,
+     "OTH": 0.069
+    },
+    "unk_share_median": 0.05,
+    "unk_share_max": 0.5551,
+    "coverage_median": 0.95,
+    "coverage_min": 0.4449,
+    "total_median": 45,
+    "total_min": 2,
+    "total_max": 517,
+    "total_lt10": 3,
+    "total_lt20": 6,
+    "nonzero_cats_median": 7.0,
+    "flag_b_country_years": 5
+   }
+  },
+  "2015": {
+   "D_GE4": {
+    "n_countries": 31,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4025,
+      "q1": 0.2976,
+      "q3": 0.4934,
+      "n": 31
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2338,
+      "q1": 0.1657,
+      "q3": 0.3235,
+      "n": 31
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1589,
+      "q1": 0.1356,
+      "q3": 0.2415,
+      "n": 31
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0409,
+      "q1": 0.0181,
+      "q3": 0.0597,
+      "n": 31
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0278,
+      "q1": 0.0186,
+      "q3": 0.0315,
+      "n": 31
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0116,
+      "q1": 0.0026,
+      "q3": 0.0349,
+      "n": 31
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4025,
+     "INJ020": 0.1589,
+     "INJ030": 0.2338,
+     "INJ040": 0.0087,
+     "INJ050": 0.0409,
+     "INJ060": 0.0278,
+     "INJ070": 0.0018,
+     "INJ080": 0.0001,
+     "INJ090": 0.0006,
+     "INJ100": 0.0002,
+     "INJ110": 0.0027,
+     "INJ120": 0.0069,
+     "OTH": 0.0116
+    },
+    "unk_share_median": 0.0114,
+    "unk_share_max": 0.9536,
+    "coverage_median": 0.9886,
+    "coverage_min": 0.0464,
+    "total_median": 17013,
+    "total_min": 877,
+    "total_max": 707138,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 0
+   },
+   "FAT": {
+    "n_countries": 31,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.296,
+      "q1": 0.1538,
+      "q3": 0.3755,
+      "n": 31
+     },
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.25,
+      "q1": 0.0,
+      "q3": 0.4297,
+      "n": 31
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0548,
+      "q1": 0.0048,
+      "q3": 0.1034,
+      "n": 31
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0421,
+      "q1": 0.0,
+      "q3": 0.1905,
+      "n": 31
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.0274,
+      "q1": 0.0,
+      "q3": 0.0385,
+      "n": 31
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0258,
+      "q1": 0.0,
+      "q3": 0.1233,
+      "n": 31
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0274,
+     "INJ020": 0.0258,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.296,
+     "INJ060": 0.0096,
+     "INJ070": 0.0,
+     "INJ080": 0.0548,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0,
+     "INJ120": 0.25,
+     "OTH": 0.0421
+    },
+    "unk_share_median": 0.0465,
+    "unk_share_max": 0.8649,
+    "coverage_median": 0.9535,
+    "coverage_min": 0.1351,
+    "total_median": 43,
+    "total_min": 2,
+    "total_max": 528,
+    "total_lt10": 3,
+    "total_lt20": 5,
+    "nonzero_cats_median": 6.0,
+    "flag_b_country_years": 0
+   }
+  },
+  "2016": {
+   "D_GE4": {
+    "n_countries": 31,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4046,
+      "q1": 0.2915,
+      "q3": 0.4782,
+      "n": 31
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2363,
+      "q1": 0.1725,
+      "q3": 0.3194,
+      "n": 31
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1595,
+      "q1": 0.1267,
+      "q3": 0.2501,
+      "n": 31
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.033,
+      "q1": 0.0159,
+      "q3": 0.0566,
+      "n": 31
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0253,
+      "q1": 0.0174,
+      "q3": 0.0296,
+      "n": 31
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0124,
+      "q1": 0.0035,
+      "q3": 0.06,
+      "n": 31
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4046,
+     "INJ020": 0.1595,
+     "INJ030": 0.2363,
+     "INJ040": 0.0083,
+     "INJ050": 0.033,
+     "INJ060": 0.0253,
+     "INJ070": 0.0022,
+     "INJ080": 0.0001,
+     "INJ090": 0.0006,
+     "INJ100": 0.0003,
+     "INJ110": 0.0024,
+     "INJ120": 0.0059,
+     "OTH": 0.0124
+    },
+    "unk_share_median": 0.0134,
+    "unk_share_max": 0.9543,
+    "coverage_median": 0.9866,
+    "coverage_min": 0.0457,
+    "total_median": 22429,
+    "total_min": 896,
+    "total_max": 714114,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 0
+   },
+   "FAT": {
+    "n_countries": 31,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.322,
+      "q1": 0.0,
+      "q3": 0.4583,
+      "n": 31
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.2763,
+      "q1": 0.2,
+      "q3": 0.375,
+      "n": 31
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0476,
+      "q1": 0.0,
+      "q3": 0.1549,
+      "n": 31
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0362,
+      "q1": 0.0,
+      "q3": 0.087,
+      "n": 31
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.0238,
+      "q1": 0.0,
+      "q3": 0.0435,
+      "n": 31
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0204,
+      "q1": 0.0,
+      "q3": 0.129,
+      "n": 31
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0238,
+     "INJ020": 0.0476,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.2763,
+     "INJ060": 0.01,
+     "INJ070": 0.0,
+     "INJ080": 0.0362,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0,
+     "INJ120": 0.322,
+     "OTH": 0.0204
+    },
+    "unk_share_median": 0.0312,
+    "unk_share_max": 0.6629,
+    "coverage_median": 0.9545,
+    "coverage_min": 0.3371,
+    "total_median": 43,
+    "total_min": 4,
+    "total_max": 528,
+    "total_lt10": 3,
+    "total_lt20": 4,
+    "nonzero_cats_median": 7.0,
+    "flag_b_country_years": 0
+   }
+  },
+  "2017": {
+   "D_GE4": {
+    "n_countries": 31,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4029,
+      "q1": 0.2799,
+      "q3": 0.4777,
+      "n": 31
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.234,
+      "q1": 0.1751,
+      "q3": 0.3221,
+      "n": 31
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1705,
+      "q1": 0.1169,
+      "q3": 0.2443,
+      "n": 31
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0305,
+      "q1": 0.0164,
+      "q3": 0.0576,
+      "n": 31
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0221,
+      "q1": 0.0169,
+      "q3": 0.0291,
+      "n": 31
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0157,
+      "q1": 0.003,
+      "q3": 0.0763,
+      "n": 31
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4029,
+     "INJ020": 0.1705,
+     "INJ030": 0.234,
+     "INJ040": 0.0084,
+     "INJ050": 0.0305,
+     "INJ060": 0.0221,
+     "INJ070": 0.0019,
+     "INJ080": 0.0001,
+     "INJ090": 0.0005,
+     "INJ100": 0.0003,
+     "INJ110": 0.0024,
+     "INJ120": 0.0068,
+     "OTH": 0.0157
+    },
+    "unk_share_median": 0.0226,
+    "unk_share_max": 0.9892,
+    "coverage_median": 0.9774,
+    "coverage_min": 0.0108,
+    "total_median": 20858,
+    "total_min": 950,
+    "total_max": 715195,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 2
+   },
+   "FAT": {
+    "n_countries": 31,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.3235,
+      "q1": 0.0,
+      "q3": 0.5,
+      "n": 31
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.25,
+      "q1": 0.1212,
+      "q3": 0.3125,
+      "n": 31
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0409,
+      "q1": 0.0,
+      "q3": 0.1339,
+      "n": 31
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0303,
+      "q1": 0.0,
+      "q3": 0.2,
+      "n": 31
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0294,
+      "q1": 0.0,
+      "q3": 0.0706,
+      "n": 31
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0136,
+      "q1": 0.0,
+      "q3": 0.04,
+      "n": 31
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0,
+     "INJ020": 0.0409,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.25,
+     "INJ060": 0.0136,
+     "INJ070": 0.0,
+     "INJ080": 0.0294,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0,
+     "INJ120": 0.3235,
+     "OTH": 0.0303
+    },
+    "unk_share_median": 0.1111,
+    "unk_share_max": 0.8889,
+    "coverage_median": 0.8889,
+    "coverage_min": 0.1111,
+    "total_median": 36,
+    "total_min": 1,
+    "total_max": 496,
+    "total_lt10": 5,
+    "total_lt20": 6,
+    "nonzero_cats_median": 6.0,
+    "flag_b_country_years": 2
+   }
+  },
+  "2018": {
+   "D_GE4": {
+    "n_countries": 31,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4126,
+      "q1": 0.2932,
+      "q3": 0.4848,
+      "n": 31
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2324,
+      "q1": 0.1771,
+      "q3": 0.3115,
+      "n": 31
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.169,
+      "q1": 0.1321,
+      "q3": 0.2366,
+      "n": 31
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0286,
+      "q1": 0.0176,
+      "q3": 0.0587,
+      "n": 31
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0251,
+      "q1": 0.0176,
+      "q3": 0.0311,
+      "n": 31
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0111,
+      "q1": 0.002,
+      "q3": 0.0304,
+      "n": 31
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4126,
+     "INJ020": 0.169,
+     "INJ030": 0.2324,
+     "INJ040": 0.0084,
+     "INJ050": 0.0286,
+     "INJ060": 0.0251,
+     "INJ070": 0.002,
+     "INJ080": 0.0,
+     "INJ090": 0.0006,
+     "INJ100": 0.0003,
+     "INJ110": 0.002,
+     "INJ120": 0.0073,
+     "OTH": 0.0111
+    },
+    "unk_share_median": 0.0138,
+    "unk_share_max": 0.9552,
+    "coverage_median": 0.9862,
+    "coverage_min": 0.0448,
+    "total_median": 19580,
+    "total_min": 1034,
+    "total_max": 723704,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 0
+   },
+   "FAT": {
+    "n_countries": 31,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK",
+     "UK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.3571,
+      "q1": 0.0286,
+      "q3": 0.5,
+      "n": 31
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.1667,
+      "q1": 0.0968,
+      "q3": 0.2951,
+      "n": 31
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.075,
+      "q1": 0.0152,
+      "q3": 0.1714,
+      "n": 31
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0455,
+      "q1": 0.0,
+      "q3": 0.0972,
+      "n": 31
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.0164,
+      "q1": 0.0,
+      "q3": 0.0541,
+      "n": 31
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0069,
+      "q1": 0.0,
+      "q3": 0.0324,
+      "n": 31
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0164,
+     "INJ020": 0.075,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.1667,
+     "INJ060": 0.0069,
+     "INJ070": 0.0,
+     "INJ080": 0.0455,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0,
+     "INJ120": 0.3571,
+     "OTH": 0.0055
+    },
+    "unk_share_median": 0.0217,
+    "unk_share_max": 0.8824,
+    "coverage_median": 0.9783,
+    "coverage_min": 0.1176,
+    "total_median": 39,
+    "total_min": 3,
+    "total_max": 530,
+    "total_lt10": 3,
+    "total_lt20": 6,
+    "nonzero_cats_median": 8.0,
+    "flag_b_country_years": 0
+   }
+  },
+  "2019": {
+   "D_GE4": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4385,
+      "q1": 0.3065,
+      "q3": 0.4924,
+      "n": 30
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.228,
+      "q1": 0.1666,
+      "q3": 0.3193,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1704,
+      "q1": 0.1243,
+      "q3": 0.2389,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0271,
+      "q1": 0.0158,
+      "q3": 0.0595,
+      "n": 30
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0241,
+      "q1": 0.0197,
+      "q3": 0.0304,
+      "n": 30
+     },
+     {
+      "cat": "INJ040",
+      "label": "Traumatic amputations (loss of body parts)",
+      "median": 0.0087,
+      "q1": 0.0049,
+      "q3": 0.0142,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4385,
+     "INJ020": 0.1704,
+     "INJ030": 0.228,
+     "INJ040": 0.0087,
+     "INJ050": 0.0271,
+     "INJ060": 0.0241,
+     "INJ070": 0.0018,
+     "INJ080": 0.0001,
+     "INJ090": 0.0005,
+     "INJ100": 0.0003,
+     "INJ110": 0.0025,
+     "INJ120": 0.0056,
+     "OTH": 0.0077
+    },
+    "unk_share_median": 0.0105,
+    "unk_share_max": 0.9534,
+    "coverage_median": 0.9895,
+    "coverage_min": 0.0466,
+    "total_median": 15332.0,
+    "total_min": 931,
+    "total_max": 718391,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 1
+   },
+   "FAT": {
+    "n_countries": 29,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.2911,
+      "q1": 0.0357,
+      "q3": 0.4839,
+      "n": 29
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.25,
+      "q1": 0.1429,
+      "q3": 0.35,
+      "n": 29
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0667,
+      "q1": 0.0093,
+      "q3": 0.1266,
+      "n": 29
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0556,
+      "q1": 0.0,
+      "q3": 0.1111,
+      "n": 29
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0312,
+      "q1": 0.0,
+      "q3": 0.0714,
+      "n": 29
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0256,
+      "q1": 0.0,
+      "q3": 0.0506,
+      "n": 29
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0141,
+     "INJ020": 0.0667,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.25,
+     "INJ060": 0.0256,
+     "INJ070": 0.0,
+     "INJ080": 0.0312,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0127,
+     "INJ120": 0.2911,
+     "OTH": 0.0556
+    },
+    "unk_share_median": 0.0,
+    "unk_share_max": 0.7126,
+    "coverage_median": 0.9907,
+    "coverage_min": 0.2874,
+    "total_median": 36,
+    "total_min": 1,
+    "total_max": 689,
+    "total_lt10": 3,
+    "total_lt20": 6,
+    "nonzero_cats_median": 7.0,
+    "flag_b_country_years": 1
+   }
+  },
+  "2020": {
+   "D_GE4": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4188,
+      "q1": 0.2938,
+      "q3": 0.4855,
+      "n": 30
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2231,
+      "q1": 0.1739,
+      "q3": 0.3233,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1689,
+      "q1": 0.1263,
+      "q3": 0.2281,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0304,
+      "q1": 0.0137,
+      "q3": 0.0507,
+      "n": 30
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0219,
+      "q1": 0.0168,
+      "q3": 0.0261,
+      "n": 30
+     },
+     {
+      "cat": "INJ040",
+      "label": "Traumatic amputations (loss of body parts)",
+      "median": 0.009,
+      "q1": 0.0043,
+      "q3": 0.0157,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4188,
+     "INJ020": 0.1689,
+     "INJ030": 0.2231,
+     "INJ040": 0.009,
+     "INJ050": 0.0304,
+     "INJ060": 0.0219,
+     "INJ070": 0.0016,
+     "INJ080": 0.0001,
+     "INJ090": 0.0005,
+     "INJ100": 0.0003,
+     "INJ110": 0.0025,
+     "INJ120": 0.0071,
+     "OTH": 0.0057
+    },
+    "unk_share_median": 0.0099,
+    "unk_share_max": 0.9531,
+    "coverage_median": 0.9901,
+    "coverage_min": 0.0469,
+    "total_median": 14703.5,
+    "total_min": 762,
+    "total_max": 633894,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 28
+   },
+   "FAT": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.2938,
+      "q1": 0.0,
+      "q3": 0.5,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.2506,
+      "q1": 0.1406,
+      "q3": 0.375,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0844,
+      "q1": 0.0116,
+      "q3": 0.1333,
+      "n": 30
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0438,
+      "q1": 0.0,
+      "q3": 0.0727,
+      "n": 30
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.0201,
+      "q1": 0.0,
+      "q3": 0.0417,
+      "n": 30
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0043,
+      "q1": 0.0,
+      "q3": 0.044,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0201,
+     "INJ020": 0.0844,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.2506,
+     "INJ060": 0.0,
+     "INJ070": 0.0,
+     "INJ080": 0.0438,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0,
+     "INJ120": 0.2938,
+     "OTH": 0.0043
+    },
+    "unk_share_median": 0.0137,
+    "unk_share_max": 0.8421,
+    "coverage_median": 0.9863,
+    "coverage_min": 0.1579,
+    "total_median": 38.5,
+    "total_min": 3,
+    "total_max": 491,
+    "total_lt10": 4,
+    "total_lt20": 6,
+    "nonzero_cats_median": 6.0,
+    "flag_b_country_years": 28
+   }
+  },
+  "2021": {
+   "D_GE4": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4252,
+      "q1": 0.3114,
+      "q3": 0.4855,
+      "n": 30
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2255,
+      "q1": 0.1676,
+      "q3": 0.3211,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1697,
+      "q1": 0.1312,
+      "q3": 0.2255,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0293,
+      "q1": 0.016,
+      "q3": 0.0509,
+      "n": 30
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0205,
+      "q1": 0.0167,
+      "q3": 0.0268,
+      "n": 30
+     },
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.0107,
+      "q1": 0.0015,
+      "q3": 0.018,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4252,
+     "INJ020": 0.1697,
+     "INJ030": 0.2255,
+     "INJ040": 0.0078,
+     "INJ050": 0.0293,
+     "INJ060": 0.0205,
+     "INJ070": 0.0018,
+     "INJ080": 0.0,
+     "INJ090": 0.0006,
+     "INJ100": 0.0003,
+     "INJ110": 0.0026,
+     "INJ120": 0.0107,
+     "OTH": 0.0051
+    },
+    "unk_share_median": 0.0093,
+    "unk_share_max": 0.9519,
+    "coverage_median": 0.9907,
+    "coverage_min": 0.0481,
+    "total_median": 14756.5,
+    "total_min": 745,
+    "total_max": 667104,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 0
+   },
+   "FAT": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.2584,
+      "q1": 0.027,
+      "q3": 0.5,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.2446,
+      "q1": 0.1429,
+      "q3": 0.3443,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.046,
+      "q1": 0.0,
+      "q3": 0.1304,
+      "n": 30
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0393,
+      "q1": 0.0,
+      "q3": 0.125,
+      "n": 30
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.0227,
+      "q1": 0.0,
+      "q3": 0.0492,
+      "n": 30
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0221,
+      "q1": 0.0,
+      "q3": 0.0476,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0227,
+     "INJ020": 0.046,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.2446,
+     "INJ060": 0.0221,
+     "INJ070": 0.0,
+     "INJ080": 0.005,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0,
+     "INJ120": 0.2584,
+     "OTH": 0.0393
+    },
+    "unk_share_median": 0.0106,
+    "unk_share_max": 0.8919,
+    "coverage_median": 0.9893,
+    "coverage_min": 0.1081,
+    "total_median": 34.5,
+    "total_min": 1,
+    "total_max": 593,
+    "total_lt10": 4,
+    "total_lt20": 7,
+    "nonzero_cats_median": 6.0,
+    "flag_b_country_years": 0
+   }
+  },
+  "2022": {
+   "D_GE4": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4114,
+      "q1": 0.3026,
+      "q3": 0.4903,
+      "n": 30
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2214,
+      "q1": 0.1683,
+      "q3": 0.3144,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1767,
+      "q1": 0.1295,
+      "q3": 0.2253,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.028,
+      "q1": 0.0127,
+      "q3": 0.0529,
+      "n": 30
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0219,
+      "q1": 0.0176,
+      "q3": 0.0277,
+      "n": 30
+     },
+     {
+      "cat": "INJ040",
+      "label": "Traumatic amputations (loss of body parts)",
+      "median": 0.0087,
+      "q1": 0.0043,
+      "q3": 0.0155,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4114,
+     "INJ020": 0.1767,
+     "INJ030": 0.2214,
+     "INJ040": 0.0087,
+     "INJ050": 0.028,
+     "INJ060": 0.0219,
+     "INJ070": 0.0014,
+     "INJ080": 0.0,
+     "INJ090": 0.0004,
+     "INJ100": 0.0003,
+     "INJ110": 0.0021,
+     "INJ120": 0.0087,
+     "OTH": 0.0049
+    },
+    "unk_share_median": 0.0091,
+    "unk_share_max": 0.9536,
+    "coverage_median": 0.9909,
+    "coverage_min": 0.0464,
+    "total_median": 16790.0,
+    "total_min": 903,
+    "total_max": 647973,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 1
+   },
+   "FAT": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.2871,
+      "q1": 0.0,
+      "q3": 0.5578,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.1918,
+      "q1": 0.0909,
+      "q3": 0.3158,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0679,
+      "q1": 0.0,
+      "q3": 0.1087,
+      "n": 30
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0404,
+      "q1": 0.0,
+      "q3": 0.1429,
+      "n": 30
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0345,
+      "q1": 0.0,
+      "q3": 0.0506,
+      "n": 30
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.0254,
+      "q1": 0.0,
+      "q3": 0.0714,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0254,
+     "INJ020": 0.0679,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.1918,
+     "INJ060": 0.0064,
+     "INJ070": 0.0,
+     "INJ080": 0.0345,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0034,
+     "INJ120": 0.2871,
+     "OTH": 0.0404
+    },
+    "unk_share_median": 0.0724,
+    "unk_share_max": 0.9545,
+    "coverage_median": 0.91,
+    "coverage_min": 0.0455,
+    "total_median": 31.5,
+    "total_min": 1,
+    "total_max": 669,
+    "total_lt10": 2,
+    "total_lt20": 6,
+    "nonzero_cats_median": 6.0,
+    "flag_b_country_years": 1
+   }
+  },
+  "2023": {
+   "D_GE4": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4185,
+      "q1": 0.3316,
+      "q3": 0.4778,
+      "n": 30
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2265,
+      "q1": 0.1736,
+      "q3": 0.3119,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1752,
+      "q1": 0.1279,
+      "q3": 0.2091,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.0239,
+      "q1": 0.0148,
+      "q3": 0.0549,
+      "n": 30
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0226,
+      "q1": 0.0197,
+      "q3": 0.0269,
+      "n": 30
+     },
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.0099,
+      "q1": 0.0028,
+      "q3": 0.0172,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4185,
+     "INJ020": 0.1752,
+     "INJ030": 0.2265,
+     "INJ040": 0.0076,
+     "INJ050": 0.0239,
+     "INJ060": 0.0226,
+     "INJ070": 0.0018,
+     "INJ080": 0.0,
+     "INJ090": 0.0006,
+     "INJ100": 0.0003,
+     "INJ110": 0.0025,
+     "INJ120": 0.0099,
+     "OTH": 0.0051
+    },
+    "unk_share_median": 0.0087,
+    "unk_share_max": 0.953,
+    "coverage_median": 0.9913,
+    "coverage_min": 0.047,
+    "total_median": 17909.0,
+    "total_min": 1002,
+    "total_max": 636807,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 1
+   },
+   "FAT": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.333,
+      "q1": 0.15,
+      "q3": 0.5071,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.2099,
+      "q1": 0.1579,
+      "q3": 0.3246,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0523,
+      "q1": 0.0,
+      "q3": 0.1412,
+      "n": 30
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0426,
+      "q1": 0.0,
+      "q3": 0.05,
+      "n": 30
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0362,
+      "q1": 0.0,
+      "q3": 0.1429,
+      "n": 30
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.0357,
+      "q1": 0.0,
+      "q3": 0.0541,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.0357,
+     "INJ020": 0.0523,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.2099,
+     "INJ060": 0.0044,
+     "INJ070": 0.0,
+     "INJ080": 0.0426,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.0,
+     "INJ120": 0.333,
+     "OTH": 0.0362
+    },
+    "unk_share_median": 0.0055,
+    "unk_share_max": 0.765,
+    "coverage_median": 0.9773,
+    "coverage_min": 0.235,
+    "total_median": 41.5,
+    "total_min": 1,
+    "total_max": 698,
+    "total_lt10": 3,
+    "total_lt20": 5,
+    "nonzero_cats_median": 7.0,
+    "flag_b_country_years": 2
+   }
+  },
+  "2024": {
+   "D_GE4": {
+    "n_countries": 30,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IE",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "top": [
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.4239,
+      "q1": 0.3111,
+      "q3": 0.478,
+      "n": 30
+     },
+     {
+      "cat": "INJ030",
+      "label": "Dislocations, sprains and strains",
+      "median": 0.2271,
+      "q1": 0.1718,
+      "q3": 0.3086,
+      "n": 30
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.1762,
+      "q1": 0.1261,
+      "q3": 0.2115,
+      "n": 30
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.025,
+      "q1": 0.0137,
+      "q3": 0.0527,
+      "n": 30
+     },
+     {
+      "cat": "INJ060",
+      "label": "Burns, scalds and frostbites",
+      "median": 0.0218,
+      "q1": 0.0185,
+      "q3": 0.0263,
+      "n": 30
+     },
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.009,
+      "q1": 0.0038,
+      "q3": 0.0171,
+      "n": 30
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.4239,
+     "INJ020": 0.1762,
+     "INJ030": 0.2271,
+     "INJ040": 0.0077,
+     "INJ050": 0.025,
+     "INJ060": 0.0218,
+     "INJ070": 0.0023,
+     "INJ080": 0.0001,
+     "INJ090": 0.0005,
+     "INJ100": 0.0002,
+     "INJ110": 0.0029,
+     "INJ120": 0.009,
+     "OTH": 0.0055
+    },
+    "unk_share_median": 0.0126,
+    "unk_share_max": 0.9522,
+    "coverage_median": 0.9874,
+    "coverage_min": 0.0478,
+    "total_median": 18108.0,
+    "total_min": 1025,
+    "total_max": 616565,
+    "total_lt10": 0,
+    "total_lt20": 0,
+    "nonzero_cats_median": 12.0,
+    "flag_b_country_years": 0
+   },
+   "FAT": {
+    "n_countries": 29,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CH",
+     "CY",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "HR",
+     "HU",
+     "IS",
+     "IT",
+     "LT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "top": [
+     {
+      "cat": "INJ120",
+      "label": "Multiple injuries",
+      "median": 0.2313,
+      "q1": 0.0,
+      "q3": 0.5349,
+      "n": 29
+     },
+     {
+      "cat": "INJ050",
+      "label": "Concussions and internal injuries",
+      "median": 0.2308,
+      "q1": 0.102,
+      "q3": 0.3077,
+      "n": 29
+     },
+     {
+      "cat": "INJ020",
+      "label": "Bone fractures",
+      "median": 0.0612,
+      "q1": 0.0,
+      "q3": 0.1333,
+      "n": 29
+     },
+     {
+      "cat": "INJ080",
+      "label": "Drownings and asphyxiations",
+      "median": 0.0385,
+      "q1": 0.0,
+      "q3": 0.0658,
+      "n": 29
+     },
+     {
+      "cat": "OTH",
+      "label": "Other not elsewhere mentioned",
+      "median": 0.0385,
+      "q1": 0.0,
+      "q3": 0.1429,
+      "n": 29
+     },
+     {
+      "cat": "INJ010",
+      "label": "Wounds and superficial injuries",
+      "median": 0.034,
+      "q1": 0.0,
+      "q3": 0.0769,
+      "n": 29
+     }
+    ],
+    "all_medians": {
+     "INJ010": 0.034,
+     "INJ020": 0.0612,
+     "INJ030": 0.0,
+     "INJ040": 0.0,
+     "INJ050": 0.2308,
+     "INJ060": 0.0,
+     "INJ070": 0.0,
+     "INJ080": 0.0385,
+     "INJ090": 0.0,
+     "INJ100": 0.0,
+     "INJ110": 0.003,
+     "INJ120": 0.2313,
+     "OTH": 0.0385
+    },
+    "unk_share_median": 0.0286,
+    "unk_share_max": 0.7619,
+    "coverage_median": 0.9714,
+    "coverage_min": 0.2381,
+    "total_median": 35,
+    "total_min": 3,
+    "total_max": 709,
+    "total_lt10": 4,
+    "total_lt20": 7,
+    "nonzero_cats_median": 6.0,
+    "flag_b_country_years": 0
+   }
+  }
+ },
+ "paired": {
+  "2015": {
+   "n_pairs": 31,
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "FR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "UK"
+   ],
+   "by_category": {
+    "INJ010": {
+     "median_diff": -0.3292,
+     "q1": -0.4769,
+     "q3": -0.2591,
+     "n_pos": 1,
+     "n_neg": 30,
+     "n": 31
+    },
+    "INJ020": {
+     "median_diff": -0.1432,
+     "q1": -0.2038,
+     "q3": -0.0588,
+     "n_pos": 4,
+     "n_neg": 27,
+     "n": 31
+    },
+    "INJ030": {
+     "median_diff": -0.2256,
+     "q1": -0.3234,
+     "q3": -0.1648,
+     "n_pos": 1,
+     "n_neg": 30,
+     "n": 31
+    },
+    "INJ040": {
+     "median_diff": -0.0078,
+     "q1": -0.0185,
+     "q3": -0.0034,
+     "n_pos": 3,
+     "n_neg": 28,
+     "n": 31
+    },
+    "INJ050": {
+     "median_diff": 0.2328,
+     "q1": 0.1114,
+     "q3": 0.2827,
+     "n_pos": 28,
+     "n_neg": 3,
+     "n": 31
+    },
+    "INJ060": {
+     "median_diff": -0.0076,
+     "q1": -0.0228,
+     "q3": -0.0004,
+     "n_pos": 7,
+     "n_neg": 23,
+     "n": 31
+    },
+    "INJ070": {
+     "median_diff": -0.001,
+     "q1": -0.0029,
+     "q3": 0.0119,
+     "n_pos": 13,
+     "n_neg": 17,
+     "n": 31
+    },
+    "INJ080": {
+     "median_diff": 0.0547,
+     "q1": 0.0046,
+     "q3": 0.1029,
+     "n_pos": 24,
+     "n_neg": 3,
+     "n": 31
+    },
+    "INJ090": {
+     "median_diff": -0.0004,
+     "q1": -0.001,
+     "q3": 0.0,
+     "n_pos": 5,
+     "n_neg": 20,
+     "n": 31
+    },
+    "INJ100": {
+     "median_diff": 0.0,
+     "q1": -0.0003,
+     "q3": 0.003,
+     "n_pos": 9,
+     "n_neg": 12,
+     "n": 31
+    },
+    "INJ110": {
+     "median_diff": 0.0,
+     "q1": -0.0023,
+     "q3": 0.0217,
+     "n_pos": 13,
+     "n_neg": 14,
+     "n": 31
+    },
+    "INJ120": {
+     "median_diff": 0.2333,
+     "q1": 0.0,
+     "q3": 0.4077,
+     "n_pos": 23,
+     "n_neg": 2,
+     "n": 31
+    },
+    "OTH": {
+     "median_diff": 0.0223,
+     "q1": -0.0001,
+     "q3": 0.0926,
+     "n_pos": 20,
+     "n_neg": 8,
+     "n": 31
+    }
+   },
+   "top_positive": [
+    "INJ120",
+    "INJ050",
+    "INJ080",
+    "OTH",
+    "INJ100"
+   ],
+   "top_negative": [
+    "INJ060",
+    "INJ040",
+    "INJ020",
+    "INJ030",
+    "INJ010"
+   ]
+  },
+  "2024": {
+   "n_pairs": 29,
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "FR",
+    "HR",
+    "HU",
+    "IS",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "by_category": {
+    "INJ010": {
+     "median_diff": -0.3938,
+     "q1": -0.4512,
+     "q3": -0.2434,
+     "n_pos": 1,
+     "n_neg": 28,
+     "n": 29
+    },
+    "INJ020": {
+     "median_diff": -0.1314,
+     "q1": -0.2002,
+     "q3": -0.0582,
+     "n_pos": 5,
+     "n_neg": 24,
+     "n": 29
+    },
+    "INJ030": {
+     "median_diff": -0.2198,
+     "q1": -0.2796,
+     "q3": -0.1698,
+     "n_pos": 1,
+     "n_neg": 28,
+     "n": 29
+    },
+    "INJ040": {
+     "median_diff": -0.0073,
+     "q1": -0.0127,
+     "q3": -0.0036,
+     "n_pos": 4,
+     "n_neg": 25,
+     "n": 29
+    },
+    "INJ050": {
+     "median_diff": 0.1664,
+     "q1": 0.0404,
+     "q3": 0.2583,
+     "n_pos": 22,
+     "n_neg": 7,
+     "n": 29
+    },
+    "INJ060": {
+     "median_diff": -0.0176,
+     "q1": -0.0216,
+     "q3": 0.0005,
+     "n_pos": 8,
+     "n_neg": 20,
+     "n": 29
+    },
+    "INJ070": {
+     "median_diff": -0.0016,
+     "q1": -0.0037,
+     "q3": 0.0017,
+     "n_pos": 8,
+     "n_neg": 21,
+     "n": 29
+    },
+    "INJ080": {
+     "median_diff": 0.0384,
+     "q1": 0.0,
+     "q3": 0.0637,
+     "n_pos": 19,
+     "n_neg": 4,
+     "n": 29
+    },
+    "INJ090": {
+     "median_diff": -0.0003,
+     "q1": -0.0008,
+     "q3": 0.0,
+     "n_pos": 3,
+     "n_neg": 16,
+     "n": 29
+    },
+    "INJ100": {
+     "median_diff": 0.0,
+     "q1": -0.0003,
+     "q3": 0.0,
+     "n_pos": 6,
+     "n_neg": 14,
+     "n": 29
+    },
+    "INJ110": {
+     "median_diff": 0.0,
+     "q1": -0.0039,
+     "q3": 0.0333,
+     "n_pos": 13,
+     "n_neg": 13,
+     "n": 29
+    },
+    "INJ120": {
+     "median_diff": 0.2016,
+     "q1": 0.0,
+     "q3": 0.504,
+     "n_pos": 21,
+     "n_neg": 3,
+     "n": 29
+    },
+    "OTH": {
+     "median_diff": 0.0144,
+     "q1": -0.0015,
+     "q3": 0.0987,
+     "n_pos": 16,
+     "n_neg": 8,
+     "n": 29
+    }
+   },
+   "top_positive": [
+    "INJ120",
+    "INJ050",
+    "INJ080",
+    "OTH",
+    "INJ100"
+   ],
+   "top_negative": [
+    "INJ040",
+    "INJ060",
+    "INJ020",
+    "INJ030",
+    "INJ010"
+   ]
+  }
+ },
+ "change_2015_2024": {
+  "D_GE4": {
+   "n_countries": 30,
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "FR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "by_category": {
+    "INJ010": {
+     "median_change": 0.0138,
+     "n": 30,
+     "n_up": 19,
+     "n_down": 11
+    },
+    "INJ020": {
+     "median_change": 0.0049,
+     "n": 30,
+     "n_up": 18,
+     "n_down": 12
+    },
+    "INJ030": {
+     "median_change": 0.0041,
+     "n": 30,
+     "n_up": 16,
+     "n_down": 14
+    },
+    "INJ040": {
+     "median_change": -0.0018,
+     "n": 30,
+     "n_up": 7,
+     "n_down": 23
+    },
+    "INJ050": {
+     "median_change": -0.0015,
+     "n": 30,
+     "n_up": 12,
+     "n_down": 18
+    },
+    "INJ060": {
+     "median_change": -0.0016,
+     "n": 30,
+     "n_up": 9,
+     "n_down": 20
+    },
+    "INJ070": {
+     "median_change": -0.0,
+     "n": 30,
+     "n_up": 14,
+     "n_down": 16
+    },
+    "INJ080": {
+     "median_change": 0.0,
+     "n": 30,
+     "n_up": 11,
+     "n_down": 12
+    },
+    "INJ090": {
+     "median_change": 0.0,
+     "n": 30,
+     "n_up": 12,
+     "n_down": 13
+    },
+    "INJ100": {
+     "median_change": 0.0,
+     "n": 30,
+     "n_up": 11,
+     "n_down": 11
+    },
+    "INJ110": {
+     "median_change": -0.0,
+     "n": 30,
+     "n_up": 13,
+     "n_down": 15
+    },
+    "INJ120": {
+     "median_change": 0.0,
+     "n": 30,
+     "n_up": 14,
+     "n_down": 11
+    },
+    "OTH": {
+     "median_change": -0.0009,
+     "n": 30,
+     "n_up": 11,
+     "n_down": 16
+    }
+   }
+  },
+  "FAT": {
+   "n_countries": 29,
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "FR",
+    "HR",
+    "HU",
+    "IS",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "by_category": {
+    "INJ010": {
+     "median_change": 0.0,
+     "n": 29,
+     "n_up": 12,
+     "n_down": 11
+    },
+    "INJ020": {
+     "median_change": 0.0,
+     "n": 29,
+     "n_up": 10,
+     "n_down": 10
+    },
+    "INJ030": {
+     "median_change": 0.0,
+     "n": 29,
+     "n_up": 5,
+     "n_down": 7
+    },
+    "INJ040": {
+     "median_change": 0.0,
+     "n": 29,
+     "n_up": 4,
+     "n_down": 3
+    },
+    "INJ050": {
+     "median_change": -0.0328,
+     "n": 29,
+     "n_up": 9,
+     "n_down": 19
+    },
+    "INJ060": {
+     "median_change": 0.0,
+     "n": 29,
+     "n_up": 4,
+     "n_down": 11
+    },
+    "INJ070": {
+     "median_change": 0.0,
+     "n": 29,
+     "n_up": 4,
+     "n_down": 8
+    },
+    "INJ080": {
+     "median_change": 0.0,
+     "n": 29,
+     "n_up": 11,
+     "n_down": 12
+    },
+    "INJ090": {
+     "median_change": 0.0,
+     "n": 29,
+     "n_up": 3,
+     "n_down": 4
+    },
+    "INJ100": {
+     "median_change": 0.0,
+     "n": 29,
+     "n_up": 4,
+     "n_down": 7
+    },
+    "INJ110": {
+     "median_change": 0.0,
+     "n": 29,
+     "n_up": 10,
+     "n_down": 7
+    },
+    "INJ120": {
+     "median_change": 0.0038,
+     "n": 29,
+     "n_up": 15,
+     "n_down": 7
+    },
+    "OTH": {
+     "median_change": 0.0,
+     "n": 29,
+     "n_up": 14,
+     "n_down": 9
+    }
+   }
+  }
+ },
+ "flag_b_by_year": {
+  "2008": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2009": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2010": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2011": {
+   "D_GE4": 1,
+   "FAT": 2
+  },
+  "2012": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2013": {
+   "D_GE4": 1,
+   "FAT": 1
+  },
+  "2014": {
+   "D_GE4": 5,
+   "FAT": 5
+  },
+  "2015": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2016": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2017": {
+   "D_GE4": 2,
+   "FAT": 2
+  },
+  "2018": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2019": {
+   "D_GE4": 1,
+   "FAT": 1
+  },
+  "2020": {
+   "D_GE4": 28,
+   "FAT": 28
+  },
+  "2021": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2022": {
+   "D_GE4": 1,
+   "FAT": 1
+  },
+  "2023": {
+   "D_GE4": 1,
+   "FAT": 2
+  },
+  "2024": {
+   "D_GE4": 0,
+   "FAT": 0
+  }
+ },
+ "severity_totals_2024": {
+  "D14-20": {
+   "n_countries": 30,
+   "total_sum": 299898,
+   "median": 1997.0
+  },
+  "D21-M1": {
+   "n_countries": 30,
+   "total_sum": 212826,
+   "median": 1511.0
+  },
+  "D4-6": {
+   "n_countries": 30,
+   "total_sum": 385809,
+   "median": 1970.5
+  },
+  "D7-13": {
+   "n_countries": 30,
+   "total_sum": 556797,
+   "median": 2759.5
+  },
+  "D_GE183_PI": {
+   "n_countries": 30,
+   "total_sum": 112053,
+   "median": 364.0
+  },
+  "D_GE4": {
+   "n_countries": 30,
+   "total_sum": 2204637,
+   "median": 18108.0
+  },
+  "FAT": {
+   "n_countries": 30,
+   "total_sum": 3100,
+   "median": 34.5
+  },
+  "M1-3": {
+   "n_countries": 30,
+   "total_sum": 415370,
+   "median": 2359.5
+  },
+  "M3-6": {
+   "n_countries": 30,
+   "total_sum": 139255,
+   "median": 804.0
+  },
+  "TOTAL": {
+   "n_countries": 30,
+   "total_sum": 2207737,
+   "median": 18159.5
+  }
+ }
+}
