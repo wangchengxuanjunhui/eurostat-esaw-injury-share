@@ -1,0 +1,128 @@
+{
+  "captions_match_manuscript": true,
+  "files": {
+    "Figure1.png": {
+      "size": [
+        4395,
+        4434
+      ],
+      "mode": "RGB",
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": null,
+      "bytes": 614740,
+      "sha256": "dac4933ff4af133efd00f54c4c9dfbb62e3886e0725467b05fdb96cbc2ff3bf9"
+    },
+    "Figure1.tif": {
+      "size": [
+        4395,
+        4434
+      ],
+      "mode": "RGB",
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": "tiff_lzw",
+      "bytes": 1274872,
+      "sha256": "98cccf592080710c88f0674f0faa4edc1a623c36cd9690a7d219d4d4bda431e6"
+    },
+    "Figure2.png": {
+      "size": [
+        6762,
+        3498
+      ],
+      "mode": "RGB",
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": null,
+      "bytes": 538620,
+      "sha256": "212759d441da5b1165bb0ffa25cd4417a31d543594fc70caae7bc6d75061562d"
+    },
+    "Figure2.tif": {
+      "size": [
+        6762,
+        3498
+      ],
+      "mode": "RGB",
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": "tiff_lzw",
+      "bytes": 1138812,
+      "sha256": "2478320f700cec8d7c94470423dc63271fbd99281093078273d8ca0dd420d09c"
+    },
+    "Figure3.png": {
+      "size": [
+        5222,
+        3302
+      ],
+      "mode": "RGB",
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": null,
+      "bytes": 570399,
+      "sha256": "4d0bc62ec48adf07cc59b38ec3b9ac9f01c9feb60ccbf521b2f5a4151ada2911"
+    },
+    "Figure3.tif": {
+      "size": [
+        5222,
+        3302
+      ],
+      "mode": "RGB",
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": "tiff_lzw",
+      "bytes": 931952,
+      "sha256": "deb20b549329debb53b49de1985d6c8ff9362a9917002a576e43ca3dfaa05887"
+    },
+    "Figure4.png": {
+      "size": [
+        6807,
+        4024
+      ],
+      "mode": "RGB",
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": null,
+      "bytes": 612629,
+      "sha256": "afc1e07d23eddf52e0e5b23757d4d4a9c013a11932c2fe495315c1f6242f069b"
+    },
+    "Figure4.tif": {
+      "size": [
+        6807,
+        4024
+      ],
+      "mode": "RGB",
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": "tiff_lzw",
+      "bytes": 1292974,
+      "sha256": "446f382c362f1943c1c880734f62ec012a8dcc6a288cba5181c8e2a8cb83f73e"
+    }
+  },
+  "figure_sources_keys": [
+    "Figure1",
+    "Figure2",
+    "Figure3",
+    "Figure4",
+    "data_sources",
+    "denominator",
+    "manuscript"
+  ],
+  "denominator": "sum of 13 injury categories (SUM13)",
+  "manuscript_line_341_caption": "- **Figure 2.** Type of injury composition in 2024, main sample: median share and interquartile range of the 13 injury categories for D_GE4 (30 countries) and FAT (29 countries), 13-category sum as denominator, with bootstrap 95% confidence intervals for all 13 categories."
+}
